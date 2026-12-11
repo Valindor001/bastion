@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bastión: defensa en tu sala</title>
 <meta name="theme-color" content="#07090d">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
 <style>
@@ -884,5 +886,6 @@ window.bastion = {grabbables, beginGrab, endGrab, fire, GUNS, ROLE, spawn: spawn
 if (document.fonts) Promise.all([document.fonts.load('900 40px Orbitron'), document.fonts.load('700 40px Rajdhani')]).then(redrawHud).catch(() => {});
 }
 </script>
+<script>if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});</script>
 </body>
 </html>
